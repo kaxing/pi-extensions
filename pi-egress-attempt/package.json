@@ -1,0 +1,30 @@
+{
+  "name": "pi-egress-attempt",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "author": "kaxing",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaxing/pi-extensions.git",
+    "directory": "pi-egress-attempt"
+  },
+  "type": "module",
+  "description": "Track internet egress attempts (URLs, searches, remote hosts) across a Pi session branch with /egress-attempt",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "extensions/egress-attempt.ts"
+    ]
+  },
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}
