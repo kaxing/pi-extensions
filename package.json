@@ -1,0 +1,11 @@
+{
+  "name": "kaxing-pi-extensions",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "author": "kaxing",
+  "type": "module",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["pi-egress-attempt/extensions/egress-attempt.ts"]
+  }
+}
