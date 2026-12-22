@@ -17,3 +17,4 @@ To enable only a specific extension, filter it in Pi's `settings.json`:
 ## Extensions
 
 - [`pi-egress-attempt`](./pi-egress-attempt) — Track internet egress attempts (URLs, searches, remote hosts) across a Pi session branch with `/egress-attempt`.
+- [`pi-thinking-slow-and-fast`](./pi-thinking-slow-and-fast) — Open a right-hand fast-thinking column (`/now`, `Ctrl+\`) seeded with main-thread context.

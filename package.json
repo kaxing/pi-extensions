@@ -6,6 +6,9 @@
   "type": "module",
   "keywords": ["pi-package"],
   "pi": {
-    "extensions": ["pi-egress-attempt/extensions/egress-attempt.ts"]
+    "extensions": [
+      "pi-egress-attempt/extensions/egress-attempt.ts",
+      "pi-thinking-slow-and-fast/extensions/pi-thinking-slow-and-fast.ts"
+    ]
   }
 }
